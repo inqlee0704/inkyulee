@@ -90,17 +90,6 @@ Yu Z\*, Yoon JS\*, **Lee IK,** Venkatesh P, Park J, Yu J, Park HS — *CVPR*, 20
 </div>
 </div>
 
-### Under Review
-
-- <span class="yr">CVPR 2027</span>Not All Missing Labels Are Equal: Absence-Aware Bone MicroCT Segmentation with DINOv3
-
-  **Lee IK,** Huang E, Lund A, Acevedo C — *submitted*
-
-- <span class="yr">CVPR 2027</span>Structure-Preserving Image Translation for Coronary Correspondence Learning
-
-  **Lee IK,** Seo S, Min J, Yoon JS — *submitted*
-{: .list}
-
 ### Thesis
 
 <div class="pub">

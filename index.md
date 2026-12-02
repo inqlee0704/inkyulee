@@ -32,7 +32,7 @@ My research sits at the intersection of physics, medical imaging, and AI — syn
 <div class="pub-body" markdown="1">
 [Disruption of marrow microenvironments in chronic lymphocytic leukemia by high-resolution synchrotron micro-computed tomography](https://www.nature.com/articles/s43856-026-01945-4)
 
-**Lee IK,** Obata Y, Pomicter A, Williams J, Kikani B, Jensen C, Sborov D, Stephens D, Acevedo C — *Communications Medicine*, 2026
+**Lee IK,** Obata Y, Pomicter AD, Williams J, Kikani B, Jensen C, Sborov D, Stephens D, Acevedo C — *Communications Medicine*, 2026
 </div>
 </div>
 
@@ -59,14 +59,14 @@ Seo S, **Lee IK,** Kim H-W, Min J, Jung C-H — *MICCAI*, 2025
 <div class="pub-body" markdown="1">
 [Gray's Anatomy for Segmenting Anything Model: Optimizing Grayscale Medical Images for Fast and Lightweight Segmentation](https://link.springer.com/chapter/10.1007/978-3-031-81854-7_16)
 
-**Lee IK,** Ku J, Choi Y — *CVPR Workshop: MedSAM*, 2024
+**Lee IK,** Ku J, Choi Y — *CVPR MedSAM on Laptop Challenge, LNCS vol. 15458*, 2024
 </div>
 </div>
 
 <div class="pub">
 <div class="pub-thumb"><img src="assets/pub_sass.png" alt="" width="417" height="417" loading="lazy" decoding="async"></div>
 <div class="pub-body" markdown="1">
-[SASS: Semi-Supervised Approach for Stenosis Segmentation](https://arxiv.org/abs/2311.10281)
+[SSASS: Semi-Supervised Approach for Stenosis Segmentation](https://arxiv.org/abs/2311.10281)
 
 **Lee IK,** Shin J, Lee Y-H, Ku JH, Kim H-W — *MICCAI Workshop: ARCADE*, 2023 · *1st place, stenosis track*
 </div>
@@ -89,6 +89,17 @@ Ku JH, Lee Y-H, Shin J, **Lee IK,** Kim H-W — *MICCAI Workshop: ARCADE*, 2023 
 Yu Z\*, Yoon JS\*, **Lee IK,** Venkatesh P, Park J, Yu J, Park HS — *CVPR*, 2020 *(\* equal contribution)*
 </div>
 </div>
+
+### Under Review
+
+- <span class="yr">CVPR 2027</span>Not All Missing Labels Are Equal: Absence-Aware Bone MicroCT Segmentation with DINOv3
+
+  **Lee IK,** Huang E, Lund A, Acevedo C — *submitted*
+
+- <span class="yr">CVPR 2027</span>Structure-Preserving Image Translation for Coronary Correspondence Learning
+
+  **Lee IK,** Seo S, Min J, Yoon JS — *submitted*
+{: .list}
 
 ### Thesis
 
@@ -122,19 +133,19 @@ Extended Quantitative Computed Tomography Analysis of Lung Structure and Functio
 
 - <span class="yr">2024 – Present</span>**Graduate Research Assistant** · UC San Diego, F² Lab
 
-  Segmentation and quantification pipeline for micro-CT; marrow microenvironments in CLL using synchrotron micro-CT.
+  Deep learning segmentation and quantitative analysis of high-resolution synchrotron micro-CT of bone and marrow; 3D bone and marrow microarchitecture in chronic lymphocytic leukemia and multiple myeloma; a frozen DINOv3-based segmentation framework for partially labeled data across five synchrotron micro-CT datasets (54 volumes).
 
 - <span class="yr">2022 – 2024</span>**Research Scientist** · Medipixel
 
-  Frame recommendation from image quality assessment, shipped in [MPXA](https://medipixel.io/products/medipixelxa); local refinement for coronary lesions and bifurcations; video-based complication detection; led the MICCAI ARCADE Challenge; automated CFD with PyFluent.
+  Coronary angiography AI models for frame selection, shipped in [MPXA](https://medipixel.io/products/medipixelxa), lesion and bifurcation segmentation refinement, and video-based complication detection; integrated imaging AI models into clinical software workflows; led the MICCAI 2023 ARCADE Challenge team.
 
 - <span class="yr">2020 – 2022</span>**Graduate Research Assistant** · KU Medical Center
 
-  Quantitative CT pipeline: deep learning segmentation, image registration, and 1D CFD modeling.
+  End-to-end quantitative lung CT pipeline — data acquisition, deidentification, 3D segmentation, airway modeling, and CFD — to investigate bronchodilator response in asthma.
 
 - <span class="yr">Summers 2019, 2020</span>**Research Assistant** · Seoul National University Hospital
 
-  Analyzed environmental exposure in lung-disease cohorts; associated QCT variables with particulate-matter exposure.
+  Government-funded project on CT image matching for structural and functional assessment of environmentally induced lung disease.
 
 - <span class="yr">2019 – 2020</span>**Undergraduate Research Assistant** · University of Minnesota
 

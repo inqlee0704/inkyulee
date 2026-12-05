@@ -104,9 +104,13 @@ Extended Quantitative Computed Tomography Analysis of Lung Structure and Functio
 
 ## Conference Presentations
 
-- <span class="yr">Oct 2025</span>Disruption of marrow microenvironments in CLL by high-resolution synchrotron micro-CT
+- <span class="yr">Oct 2026</span>A deep-learning-enabled workflow for 4D in situ SRµCT analysis of fatigue crack growth in bone
 
-  Society of Engineering Science (SES), Atlanta — **oral**
+  Society of Engineering Science (SES), West Lafayette — **oral**
+
+- <span class="yr">Dec 2025</span>[CLL bone marrow infiltration is associated with osteocyte loss and adipose tissue fragmentation: A high-resolution imaging study](https://doi.org/10.1182/blood-2025-3179)
+
+  American Society of Hematology (ASH), Orlando — poster · *Blood* 2025;146(Suppl 1):3179
 
 - <span class="yr">May 2022</span>Quantitative CT and CFD explain bronchodilator-induced regional ventilation improvement in asthma
 
